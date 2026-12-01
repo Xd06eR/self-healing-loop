@@ -1,4 +1,4 @@
-# Self-healing loop framework
+# Self-Healing Loop Framework
 
 A framework that installs a fully autonomous self-healing CI/CD loop into a project's own GitHub repo. It watches logs for failures and, for each one, files an issue, writes a fix, tests it, opens and reviews a PR, merges, deploys, and verifies — with no human in the happy path. A harness is config rather than framework code, and the model behind it is a repo variable. Two harnesses ship: Claude Code and OpenCode.
 
